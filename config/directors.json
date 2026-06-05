@@ -1,0 +1,18 @@
+{
+  "directors": [
+    {
+      "id": "kuralbayev_k",
+      "name": "Kuralbayev K.",
+      "fullName": "Kuralbayev K.",
+      "signatureImage": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==",
+      "position": "Director"
+    },
+    {
+      "id": "sikhimbekov_r",
+      "name": "Sikhimbekov R.",
+      "fullName": "Sikhimbekov R.",
+      "signatureImage": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==",
+      "position": "Director"
+    }
+  ]
+}
