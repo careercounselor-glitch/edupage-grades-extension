@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "Edupage Grades Collector",
+  "version": "1.0.0",
+  "description": "Collects grades from Edupage platform and generates professional academic transcripts in PDF format with director signatures and school seal",
+  "permissions": [
+    "storage",
+    "scripting",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://astanaboysbil.edupage.org/*"
+  ],
+  "background": {
+    "service_worker": "js/background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://astanaboysbil.edupage.org/*"],
+      "js": ["js/content.js"],
+      "css": ["css/content.css"]
+    }
+  ],
+  "action": {
+    "default_title": "Edupage Grades Collector",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "images/icon-16.png",
+      "48": "images/icon-48.png",
+      "128": "images/icon-128.png"
+    }
+  },
+  "icons": {
+    "16": "images/icon-16.png",
+    "48": "images/icon-48.png",
+    "128": "images/icon-128.png"
+  }
+}
