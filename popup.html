@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edupage Grades Collector</title>
+    <link rel="stylesheet" href="css/popup.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📚 Edupage Grades</h1>
+            <p class="subtitle">Grade Transcript Collector</p>
+        </div>
+
+        <div class="main-content">
+            <!-- Grade Selection -->
+            <div class="section">
+                <label for="classSelect" class="label">Select Grade:</label>
+                <select id="classSelect" class="select">
+                    <option value="">-- Select Grade --</option>
+                    <option value="7">Grade 7</option>
+                    <option value="8">Grade 8</option>
+                    <option value="9">Grade 9</option>
+                    <option value="10">Grade 10</option>
+                    <option value="11">Grade 11</option>
+                </select>
+            </div>
+
+            <!-- Director Selection -->
+            <div class="section">
+                <label for="directorSelect" class="label">Select Principal:</label>
+                <select id="directorSelect" class="select">
+                    <option value="">-- Select Principal --</option>
+                    <option value="sikhimbekov_r">Sikhimbekov R.</option>
+                    <option value="kuralbayev_k">Kuralbayev K.</option>
+                </select>
+            </div>
+
+            <!-- Student Information -->
+            <div class="section">
+                <label class="label">Student:</label>
+                <div id="studentInfo" class="info-box">
+                    <p class="placeholder">Loading student data...</p>
+                </div>
+            </div>
+
+            <!-- Collect Buttons -->
+            <div class="section">
+                <button id="collectBtn" class="btn btn-primary">
+                    <span class="icon">📊</span> Collect Current Quarter
+                </button>
+                <button id="collectAllBtn" class="btn btn-secondary">
+                    <span class="icon">🔄</span> Collect All Quarters
+                </button>
+            </div>
+
+            <!-- Collection Status -->
+            <div id="status" class="section hidden">
+                <div class="status-box">
+                    <div id="statusContent"></div>
+                    <div class="progress-bar">
+                        <div id="progressFill" class="progress-fill"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Collected Data Info -->
+            <div id="dataInfo" class="section hidden">
+                <div class="data-box">
+                    <h3>📈 Collected Data</h3>
+                    <div class="stats">
+                        <div class="stat">
+                            <span class="stat-label">Quarters:</span>
+                            <span id="quartersCount" class="stat-value">0</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Subjects:</span>
+                            <span id="subjectsCount" class="stat-value">0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Export Buttons -->
+            <div id="exportSection" class="section hidden">
+                <button id="exportPdfBtn" class="btn btn-success">
+                    <span class="icon">📄</span> Export to PDF
+                </button>
+                <button id="clearDataBtn" class="btn btn-danger">
+                    <span class="icon">🗑️</span> Clear Data
+                </button>
+            </div>
+
+            <!-- Preview Section -->
+            <div id="previewSection" class="section hidden">
+                <div class="preview-header">
+                    <h3>📋 Preview</h3>
+                    <button id="togglePreview" class="toggle-btn">▼</button>
+                </div>
+                <div id="previewContent" class="preview-content"></div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p class="version">v1.0.0</p>
+            <p class="help">Navigate to your Edupage grades page and click "Collect"</p>
+        </div>
+    </div>
+
+    <script src="js/pdf-exporter.js"></script>
+    <script src="js/popup.js"></script>
+</body>
+</html>
